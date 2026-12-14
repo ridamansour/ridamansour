@@ -10,7 +10,7 @@ Today I'm an ML Engineer and Information Technology student (Dual Studies) at Al
 
 * 🤖 **Conversational Agents & Perception Ensembles:** Architecting question-generation methodology for an AI Interview Agent from job descriptions and integrating a post-session perception scoring ensemble, including facial expression and emotion classification, gaze tracking for reading detection, and synthetic text/speech detection.
 
-* 👗 **Hardening WardrobeGenie:** Scaling **WardrobeGenie** solo from a university project into a production-grade context-aware recommendation engine.
+* 📱 **[WardrobeGenie Mobile](https://github.com/ridamansour/WardrobeGenie-Mobile):** four quantised models (a garment detector, CLIP and an outfit stylist) running fully on the phone, so the wardrobe never leaves the device. Built from an HCI prototype that went through personas, a heuristic review and think-aloud usability tests.
 
 * 📚 **MLOps & Agentic AI:** Completing DeepLearning.AI's **MLOps Specialization** (focusing on data validation, concept drift, and human-level performance baselines) while building with **LangChain** and **LangGraph**.
 
@@ -26,13 +26,15 @@ I gravitate toward total system ownership over managing a narrow slice. Whether 
 
 ## Toolbox
 
-* **Languages & Core:** Python (Advanced), Java, Kotlin, Swift, SQL
+* **Languages & Core:** Python (Advanced), TypeScript, Java, Kotlin, Swift, SQL
 
-* **AI & ML:** PyTorch, Graph Neural Networks (GNNs / PyTorch Geometric), Scikit-learn, Transformers, SBERT, Knowledge Distillation
+* **AI & ML:** PyTorch, Graph Neural Networks (GNNs / PyTorch Geometric), Scikit-learn, Transformers, CLIP, SBERT, Knowledge Distillation
 
 * **NLP, CV & Perception:** LangChain, LangGraph, RAG Systems, Facial Expression & Emotion Classification, Gaze Tracking, Speech & Prosody Analysis, Synthetic Content Detection, Object Detection, U-Net Segmentation
 
 * **Retrieval & Data Engineering:** Hybrid Search (BM25 + Dense Vectors + RRF), Vector Databases (Qdrant, Elasticsearch), Medallion Lakehouse Architecture, Data Quality Validation, Apache Airflow, Polars, Pandas, PostgreSQL, Object Storage (S3/MinIO)
+
+* **On-device & Mobile:** ONNX Runtime Mobile, 8-bit weight quantisation, React Native / Expo, SQLite
 
 * **MLOps & Cloud:** FastAPI, Docker, Kubernetes, Databricks, MLflow, Datadog, Terraform, GitHub Actions, GitFlow
 
@@ -52,14 +54,15 @@ I gravitate toward total system ownership over managing a narrow slice. Whether 
 
 ## Projects I'm proud of
 
-| Project                                       | TL;DR                                                                                                                                                                                                            |
-| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **ATS ML API**                                | Production-oriented candidate-job matching platform featuring hybrid dense/sparse retrieval, Learning-to-Rank, Cross-Encoder reranking, automated compliance gating, and a scale-ready ML monorepo architecture. |
-| **WardrobeGenie**                             | Context-aware fashion recommendation engine featuring object detection for garments, a distilled visual encoder, vector retrieval, and a Set-Transformer outfit ranker.                                          |
-| **Radar-Based Human Detection** *(IOAI 2025)* | U-Net semantic segmentation on multi-dimensional radar heatmaps to detect human presence through signal clutter (0.957 private leaderboard score).                                                               |
-| **Chameleon AI Word Guesser** *(IOAI 2025)*   | Offline SBERT ensemble system decoding secret words from icon sequences using category-aware boosting (89%+ leaderboard score).                                                                                  |
-| **Recipe Recommender System**                 | TF-IDF + Flask search engine over 2M+ recipes.                                                                                                                                                                   |
-| **Dog Breed Vision**                          | CNN transfer-learning classifier across 120 dog breeds.                                                                                                                                                          |
+| Project | TL;DR |
+| --- | --- |
+| **ATS ML API** | Candidate–job matching platform: hybrid retrieval (BM25 + dense vectors fused with RRF), with Learning-to-Rank and Cross-Encoder stages designed behind promotion gates, automated compliance gating, and a scale-ready ML monorepo. |
+| **[WardrobeGenie Mobile](https://github.com/ridamansour/WardrobeGenie-Mobile)** | Wardrobe app with four quantised models on the phone: a YOLOS garment detector, CLIP image and text towers, and a stylist transformer that learns your taste. Expo / React Native, ONNX Runtime, SQLite, English and Arabic. |
+| **[WardrobeGenie API](https://github.com/ridamansour/WardrobeGenie-API)** | Context-aware fashion recommendation engine: garment detection, a distilled visual encoder, Qdrant vector retrieval and a Set-Transformer outfit ranker. |
+| **[Radar-Based Human Detection](https://github.com/ridamansour/Radar)** *(IOAI 2025)* | U-Net semantic segmentation on multi-dimensional radar heatmaps to detect human presence through signal clutter (0.957 private leaderboard score). |
+| **[Chameleon AI Word Guesser](https://github.com/ridamansour/Chameleon)** *(IOAI 2025)* | Offline SBERT ensemble system decoding secret words from icon sequences using category-aware boosting (89%+ leaderboard score). |
+| **[Recipe Recommender System](https://github.com/ridamansour/Recipe-Recommender)** | TF-IDF + Flask search engine over 2M+ recipes. |
+| **[Dog Breed Vision](https://github.com/ridamansour/Dog-Breed-Vision)** | CNN transfer-learning classifier across 120 dog breeds. |
 
 ---
 

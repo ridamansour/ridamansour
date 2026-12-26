@@ -8,7 +8,11 @@ Today I'm an ML Engineer and Information Technology student (Dual Studies) at Al
 
 ## What I'm doing right now
 
-* 🤖 **Conversational Agents & Perception Ensembles:** Architecting question-generation methodology for an AI Interview Agent from job descriptions and integrating a post-session perception scoring ensemble, including facial expression and emotion classification, gaze tracking for reading detection, and synthetic text/speech detection.
+* 🤖 **Candit @ DevelopOn:** the ML platform for an AI recruiting product in Arabic and English (pre-launch). I'm its sole engineer: I set the architecture and direct AI-assisted, test-first development with Claude Code, now at 8,900+ passing tests. My focus is graph-based candidate–job matching.
+
+* 🎙️ **On-device AI interviewer (prototype):** a photoreal Gaussian-splat avatar drawn entirely in the browser, with English and Arabic lip sync and no server GPU. It held a steady 30 fps through a 30-minute test on a Galaxy S24 FE.
+
+* 🔬 **AI oversight research:** 30+ preregistered reinforcement-learning experiments on whether agents keep behaviours that oversight suppresses. I set the questions and theory and interpret the results; Claude Code implements and runs the experiments.
 
 * 📱 **[WardrobeGenie Mobile](https://github.com/ridamansour/WardrobeGenie-Mobile):** four quantised models (a garment detector, CLIP and an outfit stylist) running fully on the phone, so the wardrobe never leaves the device. Built from an HCI prototype that went through personas, a heuristic review and think-aloud usability tests.
 
@@ -20,7 +24,7 @@ Today I'm an ML Engineer and Information Technology student (Dual Studies) at Al
 
 ## How I work
 
-I gravitate toward total system ownership over managing a narrow slice. Whether designing a Medallion data lake architecture with automated quality gates, building multi-stage ML retrieval and ranking systems, prototyping graph neural network (GNN) matching models, or authoring 80+ Architecture Decision Records to justify system boundaries, I prefer to go deep on one platform than skim across five.
+I gravitate toward total system ownership over managing a narrow slice. Whether designing a Medallion data lake architecture with automated quality gates, building multi-stage ML retrieval and ranking systems, prototyping graph neural network (GNN) matching models, or authoring 83 Architecture Decision Records to justify system boundaries, I prefer to go deep on one platform than skim across five.
 
 ---
 
@@ -42,7 +46,7 @@ I gravitate toward total system ownership over managing a narrow slice. Whether 
 
 ## Roles I've held
 
-* **AI Systems Engineer Intern @ DevelopOn** *(Jun 2026 – Sep 2026)* — Architected a scale-ready ATS ML API monorepo, designed multi-stage hybrid candidate-job matching pipelines combining dense/sparse retrieval, Learning-to-Rank, and Cross-Encoder reranking, and implemented automated candidate region-gating for EU AI Act compliance. Established architectural governance through 80+ ADRs covering data ownership, model gating, service boundaries, and infrastructure scaling strategies. Also prototyped graph neural network matching models.
+* **AI Systems Engineer Intern @ DevelopOn** *(Jun 2026 – Present)* — Sole engineer on the ML platform for Candit. Authored 83 ADRs covering retrieval, ranking, MLOps, privacy and the EU AI Act; implemented hybrid candidate–job retrieval; designed and prototyped a GraphSAGE two-tower matcher; built a local, no-LLM résumé parser that now reads Arabic scans; and fixed an agent-routing failure in a live RAG chatbot. Much of the code, and nearly all of it since December 2026, was written with Claude Code under my direction.
 
 * **Software Engineer Intern @ Sada Intelligent Solutions** *(Jul 2025 – Sep 2025)* — Developed a spec-driven Android finance app (Kotlin + Firebase) using LLM-assisted development against a Penpot UI/UX design.
 
@@ -56,7 +60,7 @@ I gravitate toward total system ownership over managing a narrow slice. Whether 
 
 | Project | TL;DR |
 | --- | --- |
-| **ATS ML API** | Candidate–job matching platform: hybrid retrieval (BM25 + dense vectors fused with RRF), with Learning-to-Rank and Cross-Encoder stages designed behind promotion gates, automated compliance gating, and a scale-ready ML monorepo. |
+| **Candit ML platform** *(DevelopOn, private)* | Candidate–job matching: hybrid retrieval (BM25 + dense vectors fused with RRF), a GraphSAGE two-tower matcher, explainable scoring, and Learning-to-Rank and Cross-Encoder stages waiting behind promotion gates. |
 | **[WardrobeGenie Mobile](https://github.com/ridamansour/WardrobeGenie-Mobile)** | Wardrobe app with four quantised models on the phone: a YOLOS garment detector, CLIP image and text towers, and a stylist transformer that learns your taste. Expo / React Native, ONNX Runtime, SQLite, English and Arabic. |
 | **[WardrobeGenie API](https://github.com/ridamansour/WardrobeGenie-API)** | Context-aware fashion recommendation engine: garment detection, a distilled visual encoder, Qdrant vector retrieval and a Set-Transformer outfit ranker. |
 | **[Radar-Based Human Detection](https://github.com/ridamansour/Radar)** *(IOAI 2025)* | U-Net semantic segmentation on multi-dimensional radar heatmaps to detect human presence through signal clutter (0.957 private leaderboard score). |

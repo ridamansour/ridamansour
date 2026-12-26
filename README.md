@@ -12,7 +12,7 @@ Today I'm an ML Engineer and Information Technology student (Dual Studies) at Al
 
 * 🎙️ **On-device AI interviewer (prototype):** a photoreal Gaussian-splat avatar drawn entirely in the browser, with English and Arabic lip sync and no server GPU. It held a steady 30 fps through a 30-minute test on a Galaxy S24 FE.
 
-* 🔬 **AI oversight research:** 30+ preregistered reinforcement-learning experiments on whether agents keep behaviours that oversight suppresses. I set the questions and theory and interpret the results; Claude Code implements and runs the experiments.
+* 🔬 **AI oversight research:** 38 preregistered experiments, all in simulation, on what oversight does to a learning agent: whether it keeps behaviours that oversight suppresses, and what happens when a controller follows reward or a wrong proxy. I set the questions and theory and interpret the results; Claude Code implements and runs the experiments.
 
 * 📱 **[WardrobeGenie Mobile](https://github.com/ridamansour/WardrobeGenie-Mobile):** four quantised models (a garment detector, CLIP and an outfit stylist) running fully on the phone, so the wardrobe never leaves the device. Built from an HCI prototype that went through personas, a heuristic review and think-aloud usability tests.
 
